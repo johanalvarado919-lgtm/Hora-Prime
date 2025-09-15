@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hora Prime - Relojes Elegantes</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background-color: #000;
+      color: #d4af37;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      background-color: #111;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #d4af37;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+    }
+    .hero h2 {
+      font-size: 3em;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #000;
+      color: #d4af37;
+      text-align: center;
+      padding: 20px;
+    }
+    .contact {
+      text-align: center;
+      background: #eee;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    .contact a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hora Prime</h1>
+    <p>Estilo que marca tu tiempo</p>
+  </header>
+  <nav>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="hero">
+    <h2>Relojes elegantes a precios accesibles</h2>
+  </div>
+  <section id="productos">
+    <h2>Nuestros Relojes</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Reloj clásico" />
+        <h3>Reloj Clásico</h3>
+        <p>$60.000 COP</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Reloj deportivo" />
+        <h3>Reloj Deportivo</h3>
+        <p>$65.000 COP</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Reloj minimalista" />
+        <h3>Reloj Minimalista</h3>
+        <p>$58.000 COP</p>
+      </div>
+    </div>
+  </section>
+  <section id="nosotros">
+    <h2>Sobre Hora Prime</h2>
+    <p>Hora Prime nace con el objetivo de ofrecer relojes modernos, elegantes y accesibles para todos. Nuestra meta es que cada cliente lleve en su muñeca un accesorio que combine calidad y estilo sin pagar de más.</p>
+  </section>
+  <section id="contacto" class="contact">
+    <h2>Contacto</h2>
+    <p>Escríbenos por WhatsApp para pedidos o preguntas:</p>
+    <p><a href="https://wa.me/57XXXXXXXXXX" target="_blank">WhatsApp: +57 XXX XXX XXXX</a></p>
+    <p>Email: horaprime@example.com</p>
+  </section>
+  <footer>
+    &copy; 2025 Hora Prime - Todos los derechos reservados.
+  </footer>
+</body>
+</html>
